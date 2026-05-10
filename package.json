@@ -1,0 +1,23 @@
+{
+  "name": "tp-kafka",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "init-db": "node init-db.js",
+    "producer": "node producer.js",
+    "consumer": "node consumer.js",
+    "api": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "kafkajs": "^2.2.4",
+    "mongodb": "^7.2.0",
+    "pg": "^8.20.0"
+  }
+}
